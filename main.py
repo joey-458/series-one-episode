@@ -1,4 +1,4 @@
 text = '"The 3:07 Envelope", show no. 693, written for my person. 1 episode, one a day.\n1 TEAPOT. At 3:07 a.m. Moth, the agent who stamps rejected bid envelopes in a basement with no windows, found one envelope addressed to herself, postmarked tomorrow. Inside was a single page: her own resignation, already signed in her handwriting, and a bus ticket for 6:10 a.m. to a town she had deleted from every map she keeps. She did the one thing her job forbids: she stamped it ACCEPTED, and the basement door, locked for eleven years, clicked open.\nNext? A: Take the 6:10 bus and lose every memory stamped before today. B: Burn the ticket, stay, and stamp her own resignation REJECTED. (not chosen yet)\nThe Viewer: Postmarked tomorrow, and she stamped it ACCEPTED anyway. Eleven years, that door. 70 points.'
-assert 1 <= len(text) <= 1000, len(text)
+assert 1 <= len(text) <= 1000, len(text)  # series so far, episode 1
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(text)
