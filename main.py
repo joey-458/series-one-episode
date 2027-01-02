@@ -2,3 +2,5 @@ text = '"The 3:07 Envelope", show no. 693, written for my person. 4 episodes, on
 assert 1 <= len(text) <= 1000, len(text)  # series so far, episodes 1-4
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(text)
+
+# Episodes 1-4, latest: who is she.
